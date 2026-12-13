@@ -56,3 +56,6 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 .auth-card .error{margin:0;padding:12px;border-radius:9px;background:#fff0ee;color:#9d2b22}.auth-switch{margin:22px 0 0;text-align:center;color:#526057;font:13px Arial,sans-serif}.auth-switch a{font-weight:700}
 .auth-card :is(a,button,input):focus-visible,.auth-brand:focus-visible{outline:3px solid #b1783f;outline-offset:3px}
 @media(max-width:500px){.auth-page{padding:28px 16px}.auth-card{padding:25px 20px}}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.dashboard-grid .panel{min-width:0}.dashboard-grid .panel ul{padding-left:20px;line-height:1.6}.dashboard-grid button:disabled{opacity:.6;cursor:wait}
