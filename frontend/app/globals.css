@@ -44,3 +44,15 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 .home-page a:focus-visible{outline:3px solid #b1783f;outline-offset:4px}
 @media(max-width:760px){.home-page{padding:0 20px}.home-hero{grid-template-columns:1fr;padding:52px 0}.home-preview{transform:none}.home-header nav{gap:14px}.preview-row{grid-template-columns:50px 1fr}.preview-row b{grid-column:2}.home-hero h1{font-size:clamp(44px,11vw,70px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.home-preview{transform:none}}
+
+/* Login claro, com entrada progressiva e feedback real. */
+.auth-page{min-height:100dvh;max-width:none;display:grid;place-content:center;padding:42px 20px;background:radial-gradient(circle at 15% 15%,#e3efdc,transparent 38%),#f7f6f0}
+.auth-brand{justify-self:center;font:bold 25px Georgia,serif;text-decoration:none;color:#193f30;margin-bottom:30px}.auth-brand span{color:#ad7645}
+.auth-card{width:min(100%,460px);padding:clamp(24px,4vw,42px);background:#fffefa;border:1px solid #d8dfd5;border-radius:22px;box-shadow:0 25px 60px #164b3812}
+.auth-card h1{font-size:clamp(32px,5vw,44px);letter-spacing:-.04em;line-height:1.1;margin:12px 0}.auth-card>.muted{line-height:1.55;margin-bottom:26px}
+.auth-card .form{gap:17px}.auth-card label{font:700 13px Arial,sans-serif;gap:8px}.auth-card input{width:100%;min-height:46px;border-radius:9px;font:16px Arial,sans-serif;padding:10px 13px}
+.auth-card label small{font:12px Arial,sans-serif}.auth-password{display:flex;align-items:center;border:1px solid #aeb8ad;background:#fff;border-radius:9px}.auth-password:focus-within{outline:2px solid #164b38;outline-offset:2px}.auth-password input{border:0;min-width:0}.auth-password button{border:0;background:transparent;color:#164b38;font:700 12px Arial,sans-serif}
+.auth-submit{min-height:50px;display:flex;align-items:center;justify-content:space-between;border-radius:9px;font:700 15px Arial,sans-serif;margin-top:6px}
+.auth-card .error{margin:0;padding:12px;border-radius:9px;background:#fff0ee;color:#9d2b22}.auth-switch{margin:22px 0 0;text-align:center;color:#526057;font:13px Arial,sans-serif}.auth-switch a{font-weight:700}
+.auth-card :is(a,button,input):focus-visible,.auth-brand:focus-visible{outline:3px solid #b1783f;outline-offset:3px}
+@media(max-width:500px){.auth-page{padding:28px 16px}.auth-card{padding:25px 20px}}
